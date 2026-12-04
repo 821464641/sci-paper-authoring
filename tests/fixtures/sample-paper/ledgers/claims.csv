@@ -1,0 +1,4 @@
+claim_id,section,claim_text,claim_type,evidence_ids,status,risk,notes
+C1,Abstract,"closed-loop design reduces worst-case tracking error by 42%",empirical,N12;F3,supported,high,
+C2,Introduction,"open-loop optimal design fails under perturbation",mechanistic,N12;N13,partial,high,only two platforms
+C3,Discussion,"failure stems from control authority coupled to geometry",mechanistic,,unsupported,high,needs ablation

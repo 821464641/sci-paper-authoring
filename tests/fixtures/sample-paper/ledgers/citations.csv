@@ -1,0 +1,4 @@
+cite_key,doi,title,year,venue,used_in,supports_claims,verified,notes
+smith2024,10.1109/TRO.2024.1234567,Robust Aerial Manipulation via Closed-Loop Design,2024,IEEE T-RO,P-004;P-009,C2,yes,
+lee2023,,Learning-Based Control for UAV Manipulators,2023,ICRA,P-004,C2,no,no DOI yet
+brown2020,10.1109/LRA.2020.1111111,Geometric Control of Rotorcraft,2020,IEEE RA-L,,C2,yes,

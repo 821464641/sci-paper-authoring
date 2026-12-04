@@ -1,0 +1,2 @@
+claim_id,section,claim_text,claim_type,evidence_ids,status,risk,notes
+C1,Abstract,"closed-loop co-design reduces worst-case tracking error by 42%",empirical,N1;N2,supported,high,hardware experiments

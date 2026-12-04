@@ -1,0 +1,4 @@
+number_id,value,unit,definition_source,used_in,status,notes
+N12,42,%,"results/exp3.csv col2",P-001;P-002,consistent,"n=50"
+N13,0.87,m,"results/exp3.csv col5",P-007,consistent,
+N14,8,m/s,"config/wind.yaml",P-007,consistent,

@@ -1,0 +1,8 @@
+number_id,value,unit,definition_source,used_in,status,notes
+N1,42,%,"results/exp3.csv col2",P-001,consistent,n=50
+N2,0.87,m,"results/exp3.csv col5",P-004,consistent,
+N3,1.35,m,"results/exp3.csv col5",P-004,consistent,baseline
+N4,8,m/s,"config/wind.yaml",P-001,consistent,
+N5,6,m/s,"config/wind.yaml",P-002,consistent,
+N6,1.2,kg,"config/platform.yaml",P-001,consistent,
+N7,50,trajectories,"results/protocol.md",P-003,consistent,"n=50"
